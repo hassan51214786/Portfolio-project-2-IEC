@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 480" width="1440" height="480" role="img">
+    <title>StudyPilot | IEC Portfolio Project 02 | Hassan Ali</title>
+    <rect width="1440" height="480" fill="#072e34" rx="24"/>
+    <clipPath id="frame"><rect width="1440" height="480" rx="24"/></clipPath>
+    <g clip-path="url(#frame)"><g transform="translate(764 -12) scale(1.055)"><defs>
+    <pattern id="dots" x="0" y="0" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.05" fill="white" opacity=".19"/></pattern>
+    <filter id="shadow" x="-60%" y="-60%" width="220%" height="240%"><feDropShadow dx="0" dy="9" stdDeviation="11" flood-color="#000014" flood-opacity=".32"/></filter>
+    <radialGradient id="b"><stop stop-color="#166059"/><stop offset="1" stop-color="#072e34"/></radialGradient>
+    <linearGradient id="tone" x2="0.9" y2="1"><stop stop-color="#b6f7e0"/><stop offset="1" stop-color="#6be5c1"/></linearGradient>
+    </defs>
+    <rect width="640" height="486" fill="url(#b)"/>
+    <rect width="640" height="486" fill="url(#dots)"/>
+    <g fill="none" stroke="#f8c769" stroke-opacity=".24"><circle cx="320" cy="243" r="202"/><circle cx="320" cy="243" r="170"/><circle cx="320" cy="243" r="136"/></g>
+    <g font-family="Arial, sans-serif" fill="#072e34">
+    
+    <g transform="rotate(-7 301 250)" filter="url(#shadow)">
+      <rect x="112" y="72" width="341" height="350" rx="27" fill="#c7dbd4"/>
+      <rect x="112" y="62" width="341" height="350" rx="27" fill="#fffdfa"/>
+      <rect x="112" y="62" width="341" height="77" rx="27" fill="url(#tone)"/><rect x="112" y="109" width="341" height="32" fill="#8eedcf"/>
+      <g stroke="#063e41" stroke-width="10" stroke-linecap="round"><path d="M158 49V80M209 49V80M260 49V80M311 49V80M362 49V80M413 49V80"/></g>
+      <text x="142" y="121" font-size="21" font-weight="bold">This week</text>
+      <g fill="#547280" font-size="14" text-anchor="middle" font-weight="bold">
+        <rect x="220" y="154" width="36" height="58" rx="10" fill="#0b625b"/>
+        <text x="154" y="175">M</text><text x="196" y="175">T</text><text x="238" y="175" fill="#89f7d8">W</text>
+        <text x="280" y="175">T</text><text x="322" y="175">F</text><text x="364" y="175">S</text><text x="406" y="175">S</text>
+        <g font-size="17" fill="#142f34"><text x="154" y="199">7</text><text x="196" y="199">8</text><text x="238" y="199" fill="#fff">9</text>
+        <text x="280" y="199">10</text><text x="322" y="199">11</text><text x="364" y="199">12</text><text x="406" y="199">13</text></g>
+      </g>
+      <path d="M142 226H425M142 282H425M142 338H425" stroke="#e2e4db" stroke-width="2"/><g transform="translate(142 242)"><rect width="25" height="25" rx="8" fill="#087466"/><path d="M6 13 11 18 19 8" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><text x="40" y="19" font-size="18" font-weight="bold">Review notes</text></g><g transform="translate(142 297)"><rect width="25" height="25" rx="8" fill="#087466"/><path d="M6 13 11 18 19 8" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><text x="40" y="19" font-size="18" font-weight="bold">Practice quiz</text></g><g transform="translate(142 352)"><rect width="25" height="25" rx="8" fill="#f2efdf"/><text x="40" y="19" font-size="18" font-weight="bold">Lab report</text></g>
+    </g>
+    <g filter="url(#shadow)" transform="translate(474,288)">
+      <circle r="122" fill="#ffda8a" stroke="#ffedb0" stroke-width="3"/><circle r="111" fill="#073539"/>
+      <circle r="96" fill="none" stroke="#245754" stroke-width="6"/>
+      <path d="M0-96A96 96 0 1 1-90 33" fill="none" stroke="#83edc9" stroke-linecap="round" stroke-width="6"/>
+      <text y="-29" text-anchor="middle" fill="#83edc9" font-weight="bold" font-size="14" letter-spacing="3">FOCUS</text>
+      <text y="23" text-anchor="middle" fill="#fff" font-size="51" font-weight="bold" letter-spacing="-2">25:00</text>
+      <path d="M-7 41 9 51 -7 61Z" fill="#ffda8a"/>
+    </g></g></g></g>
+    <g font-family="DejaVu Sans,Arial,sans-serif" fill="#fffdfa">
+    <path stroke="#75e5c4" d="M74 90H112" stroke-width="4"/>
+    <text x="132" y="97" font-size="20" fill="#75e5c4" font-weight="bold" letter-spacing="3">IEC PORTFOLIO   /   02</text>
+    <text x="68" y="239" font-size="98" letter-spacing="-6" font-weight="bold">StudyPilot</text>
+    <text x="74" y="303" font-size="33" fill="#f0f3f5">A study planner with a RAG assistant</text>
+    <text x="75" y="407" font-size="24" fill="#75e5c4" font-weight="bold">Hassan Ali</text></g></svg>

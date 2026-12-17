@@ -1,0 +1,41 @@
+StudyPilot | Knowledge Base v1.0
+Hassan Ali · IEC Portfolio Project 2
+
+1. About StudyPilot
+StudyPilot is a browser-based student productivity prototype for organizing coursework, planning study sessions, tracking progress, and learning effective study habits. It is a personal organizer, not an official university system. The dashboard summarizes upcoming assignments, completed tasks and study minutes. Data is saved locally in the browser; it is not synchronized across devices. Clearing browser storage may remove saved data.
+
+2. Assignments
+Open Assignments and choose the add action. Enter the assignment title, course, due date and priority, then save. Change the assignment status as work progresses. Edit details from its existing entry or delete an assignment when it is no longer needed. Filter assignments by status or priority when available. When prioritizing, start with overdue or near-deadline tasks, especially those with high priority. Divide large assignments into small achievable milestones.
+
+3. Study Planner
+Open Planner to view the weekly study schedule. Add a session with its subject, time and duration. Edit or remove scheduled sessions as plans change. Schedule focused work before each deadline and leave spare time for revision. A balanced weekly plan includes breaks and realistic time estimates.
+
+4. Focus Timer
+StudyPilot includes a 25-minute focus timer. Start the timer, work on one task, pause if needed, and reset for a new session. After one session, take a short break of approximately five minutes. After four sessions, consider a longer break. This is the Pomodoro technique; adapt it to your needs.
+
+5. Progress
+The dashboard provides an overview of tasks and recorded study activity. Check progress regularly and adjust the plan when tasks accumulate. Progress figures are based on the browser's stored data. A completed task is a task marked complete, not proof of academic submission.
+
+6. Study Methods
+Active recall: close your notes and answer practice questions from memory, then check mistakes.
+Spaced repetition: review material over progressively longer intervals, especially difficult concepts.
+Interleaving: alternate related topics or problem types during practice.
+Practice testing: use quizzes, sample questions and past papers permitted by your course.
+Feynman technique: explain a concept in simple words, identify gaps, review and explain again.
+Time blocking: allocate defined blocks of time for specific subjects and breaks.
+
+7. Exam Preparation
+List assessed topics, identify weaker areas, prioritize upcoming exams, create a schedule, practice retrieval and review mistakes. Use permitted practice papers and instructor materials. Protect sleep and make breaks part of the plan. Avoid last-minute overload where possible.
+
+8. Academic Integrity
+StudyPilot supports independent learning. It can suggest how to study and organize work, but students should complete assessed work themselves and follow instructor rules about collaboration and AI. Verify important deadlines and course requirements with official sources.
+
+9. RAG Assistant
+StudyPilot Assistant answers questions using this knowledge base. It can describe features and recommend study techniques covered above. It does not read or change personal assignment entries, grades, accounts, or browser storage. If the document does not answer a question, the assistant should disclose that and suggest consulting the relevant instructor or official resource. Never submit passwords or sensitive information in the chat.
+
+10. Sample Questions
+How do I add an assignment? Open Assignments, add a task, fill in title, course, deadline and priority, then save.
+How does the focus timer work? Start a 25-minute focus block, then take a short break.
+What is active recall? Retrieve information from memory and check your answers.
+Can the assistant see my deadlines? No. It has access to its knowledge base, not your locally stored assignments.
+Can I use StudyPilot on different devices? The site may be opened on supported browsers, but local data does not automatically sync between devices.
